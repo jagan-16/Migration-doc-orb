@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docker to OrbStack"
+  short_description: "Migrate Docker Desktop containers and data safely"
+  default_prompt: "Migrate all my Docker Desktop containers and their data to OrbStack. Preserve the originals and verify the result."
